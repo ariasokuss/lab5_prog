@@ -1,0 +1,3 @@
+info
+execute_script script_recursive_b.txt
+show

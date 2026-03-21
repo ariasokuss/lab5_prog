@@ -1,0 +1,41 @@
+add
+BandOne
+10
+20
+5
+first band
+RAP
+AlbumOne
+100
+1500
+
+add
+BandTwo
+15
+25
+3
+second band
+POST_ROCK
+AlbumTwo
+90
+800
+
+show
+info
+min_by_number_of_participants
+filter_less_than_genre POST_PUNK
+update 1
+UpdatedBand
+100
+200
+7
+updated description
+POST_PUNK
+UpdatedAlbum
+120
+999
+
+show
+remove_by_id 2
+show
+save
